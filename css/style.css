@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #00274C; 
+  text-align: center;
+}
+
+form {
+  background-color: #00274C; 
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  color: white; 
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input[type="text"], input[type="number"] {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="email"], input[type="tel"] {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.radio-group {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  row-gap: 10px;
+  align-items: center;
+}
+
+.radio-group p {
+  grid-column: 1 / -1;
+  margin-bottom: 6px;
+}
+
+.radio-group input[type="radio"] {
+  margin: 0;
+}
+
+.radio-group label {
+  display: block;
+  margin: 0;
+}
+
+input[type="submit"] {
+  background-color: #FFCB05; 
+  color: #00274C; 
+  padding: 10px;
+  width: 100%;
+}
+
+input:required {
+  border: 2px solid red;
+}
